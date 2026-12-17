@@ -1,0 +1,97 @@
+Replication record, 17 December 2026
+Counting borrowers who would gain from a BTFP rate reset, version 1.0
+
+A clean copy was made in a temporary directory. The CSV data extracts,
+result tables and paper PDF were removed from that copy. The original
+workbook, weekly archive and 26 Board reports were kept outside it.
+CPython 3.12.14 with bytecode and site packages disabled.
+The source-data extraction also used Poppler pdftotext.
+loans.csv d27c8674a1d28bad92f4aead051153f37e9ef342b6892726d4e9f07d503d3716
+H.4.1 archive identical to original True
+h41.csv 2333d3a25e9ea7851b603f36e2911be1423b2379071b053bb7852811df9c4d59
+reports.csv b72b0ed1fef899639d22d377a2822dd8bbf04bf542acdffc3780c85de160d906
+All three extracted CSV files agree byte for byte.
+
+Numerical checks with the standard library
+Cadence 92347260.27 43150.68 124743.63 -81482.88
+P23 floor 22.0582383053
+R32 triple exclusion margin 4.518628463508 at 8000 4.333450940308
+per $1 and with $30,000 extra 0.000023147190 31.043878633
+R32 floor 31.7382943455
+PV0 floor 7014101.9785626774
+PV10000 floor 4309121.0998599732
+RV0 floor 8799523.2072067288
+RV10000 floor 5672882.5366547501
+P1111 maximum gain lower bound 43282.74742339
+R1100 maximum gain lower bound 49296.88428494
+R1010 maximum gain lower bound 12885.73892320
+R1001 maximum gain lower bound 12885.92821098
+March excess 4619.08670305 gain bound 43282.74643650
+Transport windows 51304 smallest slack 4419 gain ceiling 95.846691
+Replayed triple 65 68 1253 largest gain 5.6812
+Replayed triple 65 1587 1253 largest gain 5.6812
+Replayed triple 99 1686 409 largest gain 23.2817
+P23 count 23 net 6653563.785680 smallest split payment 500000
+R32 count 32 net 7083651.034314 smallest split payment 500000
+R251 count 251 net 9069742.909716 smallest split payment 500000
+R253 count 253 net 11085101.240000 smallest split payment 500000
+A1 count 162 net 7788657.950942 smallest split payment 500000
+A2 count 159 net 7585941.934845 smallest split payment 500000
+A3 count 153 net 7326227.758996 smallest split payment 500000
+A4 count 164 net 7714568.709292 smallest split payment 500000
+A5 count 141 net 7456927.001017 smallest split payment 500000
+A6 count 170 net 7563421.313643 smallest split payment 500000
+PV0 count 547 net 7043459.255255 smallest split payment 500000
+PV10000 count 110 net 4338419.375940 smallest split payment 500000
+RV0 count 547 net 8832845.731668 smallest split payment 500000
+RV10000 count 133 net 5737778.472069 smallest split payment 500000
+R1100 count 161 net 7333653.282381 smallest split payment 500000
+R1001 count 170 net 7950762.819134 smallest split payment 500000
+R1010 count 167 net 7810774.740218 smallest split payment 500000
+P0001 count 173 net 6723492.176037 smallest split payment 500000
+P0010 count 180 net 6705015.015621 smallest split payment 500000
+P0100 count 163 net 6622347.974229 smallest split payment 500000
+P0011 count 147 net 6645659.383537 smallest split payment 500000
+P0101 count 140 net 6578264.731763 smallest split payment 500000
+P0110 count 139 net 6472011.334497 smallest split payment 500000
+P1000 count 178 net 7522413.961103 smallest split payment 500000
+All 15 principal and 8 accrual patterns verified.
+All integer bounds and all independent cash reconciliations passed.
+All 20 result files match byte for byte.
+
+Independent cash replay
+The four columns list the history, number above the hurdle, smallest
+payment on any split advance in cents, and exposed principal in cents.
+P23 23 500000 1948896581408
+R32 32 500000 2085488191038
+R251 251 500000 2205516985322
+R253 253 500000 2177085844673
+A1 162 500000 2062035607032
+A2 159 500000 2065294402591
+A3 153 500000 2075706535653
+A4 164 500000 2063019536890
+A5 141 500000 2149371489871
+A6 170 500000 2067120179576
+PV0 547 500000 1770409924128
+PV10000 110 500000 1858647426905
+RV0 547 500000 1993832536921
+RV10000 133 500000 2153879704358
+R1100 161 500000 2076670574518
+R1001 170 500000 2062179607358
+R1010 167 500000 2069909372007
+P0001 173 500000 1923987032281
+P0010 180 500000 1882175747167
+P0100 163 500000 1934406827115
+P0011 147 500000 1927905202935
+P0101 140 500000 1931520501600
+P0110 139 500000 1944064491210
+P1000 178 500000 1951511827060
+
+Three XeLaTeX passes, TeX Live 2024. All 25 pages agree in extracted
+layout text and in a 72 dpi rendering. Times New Roman and TeX Gyre
+Termes Math are embedded. Body size is 12 bp.
+The rerun verifies the supplied finite price inequalities, aggregate
+reconciliations, attained values and exhibits. It does not rerun the
+optimizer search for candidates. Checks performed by Astra.
+PDF SHA-256  79df3101b120c3734b3174c3fff76f74f023610724df7c7a4427e5b3b252aa2c
+LaTeX SHA-256  07116c9d15db10e35a6d4afb040150312da76d9a18dc7b6d756fd9e91f1105b5

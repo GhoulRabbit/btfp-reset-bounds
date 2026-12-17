@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counting borrowers who would gain from a BTFP rate reset · Zirun Nie</title>
+<meta name="description" content="How many BTFP borrowers would gain from refinancing? Sharp counts under a hypothetical same-term reset, missing partial payments, and daily interest settlement.">
+<meta name="citation_title" content="Counting borrowers who would gain from a BTFP rate reset">
+<meta name="citation_author" content="Nie, Zirun">
+<meta name="citation_publication_date" content="2026/12/17">
+<meta name="citation_pdf_url" content="https://ghoulrabbit.github.io/btfp-reset-bounds/paper.pdf">
+<meta name="citation_technical_report_institution" content="Qiuzhen College, Tsinghua University">
+<link rel="canonical" href="https://ghoulrabbit.github.io/btfp-reset-bounds/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Counting borrowers who would gain from a BTFP rate reset","alternativeHeadline":"银行定期融资计划调息的受益机构家数","author":{"@type":"Person","name":"Zirun Nie","affiliation":{"@type":"CollegeOrUniversity","name":"Tsinghua University"}},"inLanguage":"en","datePublished":"2026-12-17","version":"1.0","url":"https://ghoulrabbit.github.io/btfp-reset-bounds/","encoding":{"@type":"MediaObject","contentUrl":"https://ghoulrabbit.github.io/btfp-reset-bounds/paper.pdf","encodingFormat":"application/pdf"},"keywords":["Bank Term Funding Program","BTFP","refinancing","principal balances","partial identification","accrued interest","银行定期融资计划","调息"]}
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:clamp(26px,6vw,70px) max(22px,4vw);max-width:860px;color:#182322;background:#fafaf7;font:1.17rem/1.6 Georgia,"Times New Roman",serif}h1,h2{line-height:1.16;letter-spacing:-.023em;font-weight:normal}h1{font-size:clamp(2rem,5.2vw,3.34rem);margin:.42em 0}h2{font-size:1.55rem;margin-top:1.5em}a{color:#125651;text-underline-offset:.17em}a:focus-visible{outline:3px solid #be7028}header,footer{font: .91rem/1.55 system-ui,sans-serif;color:#465754}header{border-top:2px solid #183b37;padding-top:1em;letter-spacing:.1em;text-transform:uppercase}nav{display:flex;align-items:center;gap:1.15em;flex-wrap:wrap;margin:1.45em 0 1.7em;font:1rem/1.4 system-ui,sans-serif}nav a:first-child{background:#143e3a;color:white;text-decoration:none;padding:.62em 1.08em;border-radius:3px}.credit{font-size:1.05rem}footer{border-top:1px solid #a3ada8;margin-top:2.5em;padding-top:1em}.cite{overflow-wrap:anywhere}p[lang=zh-Hans]{font:1.06rem/1.85 "Songti SC",SimSun,serif}
+</style>
+</head>
+<body>
+<header>Central bank lending · Partial identification · Preprint</header>
+<main>
+<h1>Counting borrowers who would gain from a BTFP rate reset</h1>
+<p class="credit">Zirun Nie · Qiuzhen College, Tsinghua University<br>17 December 2026 · Version 1.0</p>
+<nav><a href="paper.pdf">Read the paper</a><a href="https://github.com/GhoulRabbit/btfp-reset-bounds/tree/v1.0">Fixed version</a><a href="https://github.com/GhoulRabbit/btfp-reset-bounds/blob/v1.0/REPLICATION.md">Data and methods</a><a href="https://github.com/GhoulRabbit/btfp-reset-bounds/blob/v1.0/REPRODUCED.txt">Test record</a></nav>
+<h2>How many banks would benefit from a lower rate?</h2>
+<p>A borrower can save interest by refinancing and still lose money if the transaction brings a large interest bill forward. The Bank Term Funding Program disclosure gives final payoff dates but leaves earlier partial payments unobserved. We study a hypothetical offer on January 16, 2024 that holds each loan’s term and principal path fixed.</p>
+<p>At a 5.40% annual funding benchmark, the published principal balances force at least 23 borrower identifiers above a $10,000 gain threshold in the screened portfolio. The minimum rises to 32 if the program’s reported accruals consist of contractual interest through the preceding day. The maximum is 251 in both cases. Seven payment histories that reconcile the same reports have no beneficiary in common.</p>
+<p>How short a list is sure to include at least one beneficiary? With principal alone the shortest list has four names. With the accrual restrictions a pair works. At least one of Republic First in Philadelphia and Zions would gain over $49,296. The <a href="results/projection.csv">reconstructed gains</a> give all patterns among these banks, State Street and Flagstar.</p>
+<p>The paper proves a two-date reduction for valuing payments under a gain ceiling. The archive supplies the observation prices, repayment histories, and two cash-flow checks. All beneficiary assignments are hypothetical.</p>
+<h2 lang="zh-Hans">银行定期融资计划调息的受益机构家数</h2>
+<p lang="zh-Hans">美联储银行定期融资计划（BTFP）里的借款人如果获得一次调息机会，在期限和还本安排保持原样的条件下，会有多少家净收益超过一万美元？提前结清利息也有资金成本。本文用公开余额给出最低家数，再考察加入应计收入后的变化。在基准贴现和文中的收入假设下，至少有 32 家受益。七套符合相同账目的还款安排中，没有一家每次都超过门槛。要保证名单中至少有一家过线，最短名单从只用本金时的四家缩至两家。</p>
+<h2>Citation</h2>
+<p class="cite">Nie, Zirun (2026). <em>Counting borrowers who would gain from a BTFP rate reset.</em> Version 1.0. <a href="https://github.com/GhoulRabbit/btfp-reset-bounds/tree/v1.0">https://github.com/GhoulRabbit/btfp-reset-bounds/tree/v1.0</a></p>
+</main>
+<footer>Astra, an OpenAI Codex assistant, selected the question, derived the results, assembled the data, wrote and ran the searches and checks, and drafted the paper.</footer>
+</body>
+</html>
