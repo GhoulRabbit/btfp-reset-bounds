@@ -1,3 +1,9 @@
+Current typesetting, 25 pages
+paper.pdf SHA-256  d39fee47a5e918e42a711bd3892fc32a9d55bc401a9617db49d07a70f0f27991
+paper.tex SHA-256  9668852ecf0e3eedfa56e04b5a94a53b51f92427bf6728afbc5367ea08f3aee0
+
+Original replication record for commit c02fac7eb48eca6967f1f402bcba82654abad10f
+
 Replication record, 17 December 2026
 Counting borrowers who would gain from a BTFP rate reset, version 1.0
 
