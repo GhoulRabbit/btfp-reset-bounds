@@ -4,7 +4,9 @@ Zirun Nie · Qiuzhen College, Tsinghua University · 17 December 2026 · Version
 
 [Paper](paper.pdf) · [Source](paper.tex) · [Data and replication](REPLICATION.md) · [Checks](REPRODUCED.txt) · [Version 1.0](https://github.com/GhoulRabbit/btfp-reset-bounds/tree/v1.0)
 
-## How many borrowers would gain from refinancing?
+## Number of borrowers benefiting from refinancing
+
+How many borrowers would gain from refinancing?
 
 Consider a hypothetical one-time reset to 4.76% on January 16, 2024 for a screened portfolio of 679 advances at 547 institutions in the Federal Reserve’s Bank Term Funding Program. A borrower can take the entire offer or decline. Maturity and principal payments stay fixed. Accepting makes the interest already accrued due immediately. The cost of moving that payment forward can exceed the saving from a lower coupon.
 
@@ -18,7 +20,9 @@ The disclosure includes the last repayment date for each loan. Earlier partial p
 
 The last row assumes cumulative revenue is contractual interest accrued through the day before each report date. The minimum is 32 even when each reported total can be off by an additional $30,000. The common intersection of the sets in seven admissible histories is empty. No borrower is identified as a certain beneficiary. The proposed offer is hypothetical and the generated histories do not describe actual decisions.
 
-## Which borrowers can be named?
+## Identification of individual borrowers
+
+Which borrowers can be named?
 
 Take a list chosen after seeing the public totals, before learning the missing payments. With principal alone, a list of four is enough to guarantee a beneficiary. Every three-name list can fail. With the accrual information the shortest list has two members. At least one of Republic First in Philadelphia and Zions would gain over $49,296. On the four-bank list (Republic First, Zions, State Street, Flagstar), [all 15 nonempty patterns are possible with principal, exactly 8 with accruals](results/projection.csv). These are statements about the experiment. The two receiver loans in the 2023 adjustments belong to a different bank, First Republic in California.
 
@@ -26,7 +30,7 @@ Take a list chosen after seeing the public totals, before learning the missing p
 
 The proof allows repayment dates to change accrued interest for every surviving dollar. It uses a support reduction to price a loan under a gain ceiling. Signed observation prices prove lower bounds. Complete repayment histories prove attainability. See [the seven intersections](results/intersection.tex), [the integer price calculations](results/lower.csv) and [the attained counts](results/witnesses.csv).
 
-## Reproduce the tables
+## Reproduction of the tables
 
 Run from the directory containing this file with CPython 3.12 and assertions enabled.
 
@@ -44,4 +48,4 @@ The check uses the Python standard library, local public-data extracts and the d
 
 Nie, Zirun (2026). *Counting borrowers who would gain from a BTFP rate reset.* Version 1.0. [Fixed archive](https://github.com/GhoulRabbit/btfp-reset-bounds/tree/v1.0). Machine-readable citation in [CITATION.cff](CITATION.cff).
 
-Astra, an OpenAI Codex assistant, selected the question, derived the results, assembled the public inputs, wrote and ran the searches and verification programs, and drafted the paper. A [separate study](https://ghoulrabbit.github.io/first-republic-interest-premium/) used these accounts to recover the First Republic surcharge. Here that surcharge is a disclosed input.
+Astra, an AI assistant from OpenAI, selected the question, derived the results, assembled the public inputs, wrote and ran the searches and verification programs, and drafted the paper. A [separate study](https://ghoulrabbit.github.io/first-republic-interest-premium/) used these accounts to recover the First Republic surcharge. Here that surcharge is a disclosed input.
