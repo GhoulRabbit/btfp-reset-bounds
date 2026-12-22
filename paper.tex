@@ -35,7 +35,7 @@
 \noindent\textbf{Abstract.}
 The Federal Reserve discloses when each Bank Term Funding Program advance was paid in full. An earlier partial payment could both reduce the principal and settle outstanding interest. We ask how many borrowers would gain more than \$10,000 from a hypothetical reset at the rate on the busiest origination day, holding subsequent principal payments fixed. For a portfolio selected by a maturity test and a daily funding benchmark of 5.40\% per year, the sharp minimum rises from zero in the loan file to 23 with published principal balances. If reported accruals measure interest through the preceding day, the minimum rises to 32 and the maximum is 251. No named bank has to clear the hurdle. Yet the shortest list guaranteed to include a beneficiary shrinks from four banks to two when we add accruals. We prove the lower counts by pricing aggregate observations. With repayment dates fixed, gains are linear in payment sizes. Deleting a settlement date weakly lowers unrounded gains, so a loan subject to a gain ceiling needs at most two payment dates in the price calculation. A matching argument rules out every shorter list. Explicit histories attain both count endpoints even with a \$5,000 minimum on each installment of a split loan.
 
-\section{A cheaper coupon can bring interest forward}
+\section{Interest payment timing under lower coupon rates}
 On June 1, 2023, Cadence Bank borrowed \$3.5 billion under the Bank Term Funding Program (BTFP) at 5.15\%. The Federal Reserve's workbook records final repayment on December 5. The same borrower took a new \$3.5 billion advance that day at 5.10\% and paid it in full nine days later \cite{book}. Consider the nine days in isolation. If the original balance had been intact, five basis points on \$3.5 billion would have saved \$43,151 in interest. What could make that trade unattractive?
 
 The old advance had run for 187 days. Without interim payments it would have carried \$92.35 million in unpaid interest. Replacing the advance on December 5 would bring this bill forward by nine days relative to paying it on December 14. At 5.40\% per year, compounded daily on a 360-day basis, the cost of advancing the bill to December 5 is \$124,744 measured on December 14. The net difference in December 5 dollars is \emph{negative} \$81,483. The calculation uses no earlier payments, no term extension and no rounding. Cadence itself reports a fourth-quarter refinancing and a rate of 4.84\% by year-end \cite{cade}. The nine-day comparison leaves out the rest of that sequence.
@@ -77,8 +77,8 @@ The accounting restrictions build on a separate study of the rate charged on two
 
 Moment inequalities provide the starting point \cite{moments}. The simple observation that a linear objective with one budget and one mass constraint has a two-point optimum is familiar. Here the coefficients of that budget change when a payment date disappears. The step that makes the reduction work is the direction of the change after deletion. It allows us to check a small family of one-loan comparisons while retaining institution-level thresholds and all the dated accounting restrictions.
 
-\section{An offer on the busiest day}
-\subsection{The public records}
+\section{Counterfactual offer on the peak lending date}
+\subsection{Public records of program advances}
 The Board's disclosure contains 9,812 advances for \$759,593,841,689.01 across 1,806 borrower RSSD identifiers \cite{book}. We use the RSSD as the unit of aggregation throughout. An identifier can have many advances. The file records principal at issue, annual coupon, origination, scheduled maturity and final payment. It explicitly allows earlier partial repayments. Four of the 251 origination dates have more than one reported coupon. We retain the row rates. The five busiest dates each have a single observed rate.
 
 January 16 accounts for 523 new advances to 475 institutions for \$70.031 billion. Eight days later, the Board announced a floor tied to interest on reserve balances for new loans \cite{floor}. Our exercise uses the observed 476 basis points on January 16. The annual rate on reserve balances was then 5.40\% \cite{iorb}. We use that rate to set a constant opportunity-cost benchmark. It is a scenario, with daily compounding specified below. We have no measure of the marginal funding curve of each institution.
@@ -93,7 +93,7 @@ We admit payments on weekdays other than the Reserve Bank holidays listed in the
 \]
 Dates of settlement are precisely the dates with positive payments. We examine both the cent model and the narrower model requiring every payment, including the last, to be at least \$5,000 whenever an advance has more than one payment. An advance paid once may be smaller.
 
-\subsection{Interest and exercise}
+\subsection{Interest and exercise decisions}
 Write \(B=365\cdot10,000\). The Board specifies simple daily interest on outstanding principal, a 365-day denominator and daily rounding to cents. Interest starts on the origination date. We read FAQ D.10 as settling all accrued interest on the advance whenever any principal is repaid \cite{faq}. A payment on day \(h\) settles interest through day \(h-1\). That day's closing balance starts the next accrual period. In the examples that require a tie rule we round half a cent upward. The outer bounds allow either rule.
 
 The offer follows any ordinary principal and interest payments on day zero and precedes accrual for that day. Only old rows with \(s_i<0<f_i\) can enter. The file has 1,588 such rows. Of them, 856 at 643 institutions carry more than 476 basis points. The screen below retains 679 at 547 institutions. Their \$23.051 billion is \emph{original face}. The balance exposed to the offer depends on the history.
@@ -116,7 +116,7 @@ The positive part implements the option to decline. The threshold \(K\) is charg
 
 
 \section{A maturity test for a lower rate}
-\subsection{The bill due at the next payment}
+\subsection{Interest due at the next payment}
 Fix a row with \(s<0<f\) and \(c>c_*\). Suppress its subscript and ignore rounding for now. Write
 \[
  d=\frac{c-c_*}{B},\qquad A=\frac{(-s)c}{B}.
@@ -154,15 +154,15 @@ For the rest of the paper let \(U_i(x)\) denote the unrounded gain on a screened
 \end{equation}
 This allowance is per advance, regardless of the number of partial payments. We use \(e_b=\sum_{i\in\setA_b}e_i\). The strict screen applies to unrounded gains. Equation \eqref{eq:error} keeps small balances and ties in the calculation.
 
-\subsection{How often the sign can change in a short comparison}
+\subsection{Bounds on sign changes over short horizons}
 For a descriptive check, keep institution-dates with exactly one final payment and one origination. Require equal original amounts, an early payoff, and a lower new rate. There are 2,489 pairs at 722 institutions. Use the shorter of the new advance's observed life and the old advance's remaining scheduled term as the horizon \(h\). In 2,235 pairs the new advance ends by the old maturity. These counts are reproducible from the loan file, even though the amounts paid at the overlap are missing.
 
 Suppose for this calculation alone that the original advance stayed intact and the new balance remains intact up to the comparison date. Set \(c_*\) to the observed new coupon. If \(V\) is face value, \(Vhd\) is the saving measured at the comparison date and \(VA(\beta^{-h}-1)\) the corresponding cost of advancing interest. At the 540 basis point benchmark the latter is larger in 61 pairs, including 56 of the 2,235 shorter bridges. At 300 basis points the counts are 34 and 32. At 800 they are 85 and 76. This is a sign diagnostic under a common terminal settlement. Matching the original amounts says little about the true balance or the purpose of either transaction. In particular, the longer replacement can itself be valuable.
 
-\section{Two sets of public accounts}
+\section{Reconciliation of public accounts}
 The program's stock of loans and the amounts attributed to interest impose different restrictions. Define \(\pp\) to be the histories obeying \eqref{eq:mass} and the principal observations in this section. Define \(\rr\subseteq\pp\) by adding the receipt hypothesis. Both refer to the same observed advances.
 
-\subsection{Principal}
+\subsection{Outstanding principal}
 Write \(B_v=\sum_i X_i(v)\) for total principal at close on date \(v\). First Republic entered receivership on May 1, 2023 \cite{fdic}. The Board reports the surviving BTFP advances on the H.4.1 line for other credit extensions from receivership, with an additional 100 annual basis points until repayment \cite{other}. Let \(F_0\) be workbook rows 41 and 815, \(v_0\) the transfer date, and
 \[
  H_v=B_v-\one_{\{v\ge v_0\}}\sum_{i\in F_0} X_i(v).
@@ -191,8 +191,8 @@ For outer bounds we remove the cent operator in \eqref{eq:inc} and add
 \]
 to the \$500 tolerance. The sum counts all possible loan-days through the cutoff. The histories that establish attainability use actual daily cent rounding and the original tolerances.
 
-\section{Pricing the accounts}
-\subsection{Dated prices}
+\section{Valuation of the accounts}
+\subsection{Date-specific prices}
 All observations in the relaxed system now have the form
 \begin{equation}\label{eq:moment}
   y_j-\epsilon_j\le \sum_{i,h} a_{jih}x_{ih}\le y_j+\epsilon_j .
@@ -229,7 +229,7 @@ Freeze the coefficients at the original supports. Allow zero masses on these sup
 
 
 
-\subsection{Two-date calculation}
+\subsection{Two-date valuation}
 For one advance put all \(V_i\) at \(h\) and write \(a(h)=V_i g_i(h)\) and \(p(h)=V_i P_i(h)\). For dates \(l<h\), a share \(z\) paid at \(h\) and the rest at \(l\) give the price \(p(l)+z(p(h)-p(l))\). When \(h>0\) and \(0<z<1\) the gain is
 \begin{equation}\label{eq:step}
  a(l)+z\Delta(l,h),\qquad
@@ -272,7 +272,7 @@ Subtract the price of the borrower's holdings from its indicator. If the indicat
 
 A useful feature of \eqref{eq:count} is that it can certify an integer optimum without solving an integer program to optimality. We need a right side strictly greater than \(n-1\) and an independent feasible history with exactly \(n\) institutions above the hurdle. Small changes in the chosen prices are harmless as long as the strict gap survives.
 
-\section{Sharp endpoints and identification by name}
+\section{Sharp endpoints and borrower identification}
 \begin{theorem}\label{thm:counts}
 Take \(K=\$10,000\), the portfolio in Proposition~\ref{p:screen} at \(r=540\), and the January 16 offer. At the benchmark curve the sharp minima and maxima are those of Table~\ref{tab:main}. Over the full class \eqref{eq:discount} the minima are unchanged and all three maxima are 253. The same endpoints obtain with the \$5,000 minimum on payments of split advances. Under \(\rr\) even at the benchmark curve no single borrower is above \(K\) for every feasible history.
 \end{theorem}
@@ -327,7 +327,7 @@ History & Group targeted & Above hurdle & Common so far\\
 
 The last column counts institutions common to all rows through the indicated history. The construction need not minimize the number of beneficiaries again after targeting a group. For example, A1 has 162 beneficiaries yet it excludes seven of the original 32. This distinction between a minimum cardinality and a common subset is the reason a public observer cannot name individual borrowers from the lower bound.
 
-\subsection{The shortest list that must contain a beneficiary}
+\subsection{Minimum size of a list containing a beneficiary}
 
 Suppose an analyst can check individual records at a few banks. How many must she put on her list to be sure of finding at least one gain above \(K\)? The list is chosen after seeing the accounts but before learning the hidden payments. For restrictions \(\mathcal H\) let
 \[
@@ -449,7 +449,7 @@ This margin uses count units. It remains above \(4.33\) with the extra \(\$8,000
 Write a 1 for a gain strictly above the threshold, in order \(A,Z,S,F\). Under \(\rr\), R32 gives 1111. A1, A2, A5 and A6 give 1101, 1110, 0111 and 1011. Three additional histories R1100, R1010 and R1001 realize the patterns given by their suffixes. All eight work under \(\pp\) as well. The other seven nonempty patterns occur in P0001, P0010, P0100, P1000, P0011, P0101 and P0110. Each history respects the minimum on split payments. The \rep\ checks these assertions with exact cash flows. This proves both the list sizes and the statements about the four banks.
 \end{proof}
 
-\subsection{What one additional balance would settle}
+\subsection{Identification from an additional balance}
 
 The accounts used to define the family of histories matter even for a question about one bank. Borrower \(A\) is Republic First Bank of Philadelphia, listed as DBA Republic Bank. Its receivership on April 26, 2024 \cite{republic} is distinct from the 2023 First Republic case in Section 4. An acquisition presentation dated April 29 lists \(\$0.6\) billion for BTFP repayment among anticipated uses of funds \cite{fulton}. That estimate is not a measurement of the three balances at the previous close. It motivates asking what a verified lower bound on those balances would imply.
 
@@ -459,7 +459,7 @@ All three rows have April 29 as final payment. A dollar outstanding at the Frida
 \]
 Thus adding this lower bound to \(\rr\) would reduce the shortest list to a single name. R32 has \(\$240{,}724{,}370.02\) at that close, so the strengthened model is feasible and its minimum count stays at 32. A5 has just \(\$15,000\). The difference explains why identifying a beneficiary from a bank-specific release and doing so from program totals are separate questions.
 
-\subsection{How much does the receipt hypothesis matter?}
+\subsection{Sensitivity to the receipt assumption}
 The right side of \eqref{eq:count} for R32 falls by \(0.0000231471904\,\eta\) if each cumulative receipt is allowed another \(\eta\) dollars of error. This coefficient is the sum of the absolute receipt prices in dollar units. Even with \(\eta=30,000\) the bound exceeds \(31.0438\). R32 still belongs to the enlarged set, so 32 remains sharp. This perturbation admits offsets of arbitrary sign by reporting date. It does not cover a change of accounting convention as large as a whole day's program interest. Removing the receipt hypothesis altogether returns the sharp minimum of 23.
 
 Calendar assumptions matter in a different way. For the principal lower bound we can admit every calendar date after origination, subject to one extra restriction. An advance made on Friday, January 12, 2024 has no payment on January 13--15, the weekend and the following holiday. The same 19 prices then give \(22.0135052773\), so 23 is still sharp. If we also drop this restriction the calculation gives \(21.9761139974\). In that enlarged model we can place the minimum between 22 and 23. The calculation leaves the last unit open.
@@ -487,7 +487,7 @@ The lower column rounds \eqref{eq:val} down. The next column rounds a feasible v
 
 Every lower bound in Table~\ref{tab:money} holds for all curves in \eqref{eq:discount}. The upper examples use the benchmark and impose the minimum on split payments. Thus each bracket applies both with and without that minimum. The largest gap is 1.15\%. For either hurdle the bracket with the accrual restriction lies entirely above the bracket based on principal. Even after allowing for the gaps, adding the accruals raises the minimum by at least \$1.33 million at \(K=\$10,000\).
 
-\subsection{Date, funding rate and hurdle}
+\subsection{Offer date, funding rate and benefit threshold}
 The following comparisons use a deliberately smaller information set so that each offer can be tested after the same data reduction. Keep the full loan file and use only Wednesday observations strictly after the offer and weekly means with no dates before it. Allow all calendar days after origination. Assign amounts repaid by the offer date to a single zero-duration category. The subsequent daily balance path retains its complete effect on those measurements. Neither First Republic advance survives to the earliest of these offers.
 
 The table entries below are lower bounds under this reduction. They apply in particular to histories satisfying all the accounts. We have not maximized the price inequalities for each case. A small bound can reflect a weak inequality as well as a small opportunity.
@@ -538,7 +538,7 @@ Table~\ref{tab:hurdles} uses \eqref{eq:val} for dollars and a weaker row test fo
 \]
 This makes the middle comparison informative about the method. At \$10,000 the weaker calculation certifies 22. Pricing settlement dates jointly on each loan certifies 23 using just a subset of these same weekly observations and the January holiday restriction. Adding measured accruals and the full accounting calendar brings the count to 32.
 
-\section{Interpretation}
+\section{Interpretation of borrower gains}
 A record of loan terms can identify a spread without identifying who would profit from replacing it. Three separate clocks matter. A loan starts accruing at origination, a partial payment clears the interest bill, and the public accounts record stocks and accruals on their own dates. The first guides portfolio selection. The second makes gains depend on the support of repayments. The third limits the histories that can be assigned to all borrowers together.
 
 The count results describe the option to reset at a common rate, with principal and term held fixed. Real borrowers might extend maturities, release collateral, face binding liquidity constraints or attach value to waiting. We have measured none of those effects. Similarly, a bank in a constructed beneficiary set has made no observed mistake. The histories are alternative allocations consistent with specified releases. The two identification problems give different guidance to an analyst who can request additional records. Principal alone supports a minimum count of 23 but requires four names on a list. The accrual series increases the minimum to 32 and narrows the search to two. A targeted stock disclosure can narrow it again.
@@ -564,7 +564,7 @@ For example, let \(L_{\pp}\) and \(L_{\rr}\) be the right sides of \eqref{eq:cou
 \]
 The complete integer inputs, as well as each institution's unrestricted and budgeted price contribution, are provided with the code.
 
-\subsection{Finding and checking the histories}
+\subsection{Construction and verification of repayment histories}
 For discovery, group rows with the same origin, payoff date, rate and accounting treatment when no borrower restriction distinguishes them. Represent each dollar by a choice of its payment date. For values use the epigraph form of \eqref{eq:val}. For counts, let a fraction \(z_b\) of each row at \(b\) take the unrestricted branch and \(1-z_b\) the budgeted branch. The latter receives budget \((1-z_b)k_b\). Minimize \(\sum_b z_b\) with the accounting restrictions. Price searches also added columns for pairs in \eqref{eq:candidate}. The output of this step is a set of candidate weights. No claim about a floating point optimum enters the inequalities.
 
 To construct allocations, start with the candidate beneficiaries of the relaxation. Constrain the other institutions' gains by fixing their first possible settlement dates. Reallocate unused principal on other rows while matching the aggregate records. Revising a settlement date can free more capacity than adjusting the amount paid on it. On a fixed support the unrounded gain is linear, so a last search can adjust amounts with positive lower bounds on installments. We repeated this step with a \$5,000 minimum. The separate searches for dollar values and for excluding groups from the beneficiary list need not preserve the number in an earlier solution.
@@ -574,9 +574,7 @@ The archive records every payment other than the last for each split advance. Su
 For Theorem~\ref{thm:list}, \texttt{matching.py} computes the interval demands by including originations from latest to earliest. This includes loans originated after the offer in the original demand. At each left endpoint the program sweeps the deadlines in increasing order. A row reaching its original deadline enters the original demand and leaves the extra demand. The file \texttt{matching.csv} keeps the tightest interval for each relevant left endpoint. Three example reassignments are also valued from scratch. The full proof for triples uses the interval inequalities.
 
 \section*{Acknowledgment}
-Zirun Nie proposed a program of empirical finance research using public records and reproducible calculations. Astra, an OpenAI Codex assistant, selected the reset question, derived the settlement and support arguments, assembled the data, designed and ran the searches and independent checks, and drafted this paper. The distinction between accrual and cash collection became central when the nine-day Cadence comparison reversed sign.
-
-
+I proposed a program of empirical finance research using public records and reproducible calculations. Astra, an AI assistant from OpenAI, selected the reset question, derived the settlement and support arguments, assembled the data, designed and ran the searches and independent checks, and drafted this paper. The distinction between accrual and cash collection became central when the nine-day Cadence comparison reversed sign.
 
 \begin{thebibliography}{99}
 \bibitem{mortgage}
